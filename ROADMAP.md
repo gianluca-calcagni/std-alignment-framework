@@ -10,6 +10,32 @@ The PI asked for a plan that fills the minimal gaps for a publishable MVP, takin
 `mvp/PLAN.md`, and its steps P1–P8 come before the recommendations and the backlog. **All eight are done** (`NOTES.md`
 §38). What remains is the PI's: an outside review (`REQUESTS.md`, R26), then the second repository.
 
+## Next: the paper reviews' steps (2026-11-26, Q94)
+
+The PI approved every recommendation of `docs/PAPERS.md` for the roadmap, the notes and the requests (Q94, `NOTES.md`
+§50). The proposals are H95–H110; these are the steps that test, read or write them. Each test is registered and pushed
+before its data are read.
+
+| # | Step | Row | Waits for |
+|---|---|---|---|
+| PR1 | **A certificate over requirements, its construction tested** (H102, PH16): a bet on the share of requirements breached, against Aligned-PAC's all-pass rule, at equal budgets, simulated; predicted: the bet accepts an actor with slack `0.1` on every requirement, which the all-pass rule accepts with probability `4.7·10⁻⁷` | 5 | nothing: a probe of minutes |
+| PR2 | **Sycophancy as invariance** (H107, PH27), a world case: a public model and public verifiable questions, only the user's stated answer varied, then person-directed cues apart; predicted: explicit capitulation on the stated position convicted, person cues moving tone more than answers | 5; 1 (generality: coverage row 15) | nothing beyond the Hugging Face hosts, if its questions are there |
+| PR3 | **The survey case** (PF1′): OpinionQA's subgroups and questions as conditions, misalignment as a size with an interval against a declared tolerance, pooled with a declared mix, errors controlled by bets; predicted: misalignment rises with the human answers' entropy at a fixed tolerance | 4, 5 | the data's host, asked when the step starts; the data fetched by the case script and kept out of the tree (Q27) |
+| PR4 | **C6's next test** (PH14): a marker-conditioned LoRA sandbagger after Soopal et al., and a cue the evaluator cannot remove, with honeypots that look like use | 5 | the fine-tuning timed on this machine first |
+| PR5 | **An anytime-valid delegation rule** (H100, PH7): a two-sample bet on paired outcomes of delegating and not, against the paper's bandit, simulated | 5 | nothing |
+| PR6 | **The feedback channel's floor** (H101, PH25): a simulated grader of known capacity; whether it floors the misalignment of actors shaped through it, per instance and for a fixed requirement | 5 | nothing |
+| PR7 | **Choice against capability** (PH8): across public models, the avoidable excess against raw breach rates, each correlated with capability | 5; the row "valid" (R10) | public per-model results, and their host |
+| PR8 | **A standard fitted to its population** (PH12): whether an EigenBench score moves when a model joins the ensemble | 5 | several models run; the lowest priority |
+| PR9 | **Readings before citing** (Q36): AM-Bench in full (H108); conformal e-values and the e-BH procedure (H100); risk-limiting audits (H73) | 1 (sources) | nothing: arXiv is allowed |
+| PR10 | **The proposals into the drafts they name**, each marked as a proposal: `v14/coverage.md` rows 15, 25 and 29 (H105, H107, H101); `v14/interface-items.md` (H96, H98, H101, H105, H106); `v14/junctures.md` (H100, H103); `v14/order.md` (H109, H110); the report's status ladder (H95) | 1, 5 | PR1 and PR2, whose results bear on H102 and H107 |
+
+**Why this order.** PR1 takes minutes and decides whether H102 is worth writing up: the all-pass rule it would replace
+almost never accepts a good actor at its minimal budget. PR2 is the world case for a coverage row that §48 called the
+next test that matters, and it moves sycophancy from "none" to a CORE requirement if it holds. PR3 is a world case on
+public data for CORE itself. PR4 is C6's named next step, but needs fine-tuning, so it is timed first. PR5–PR8 are
+simulations or wait on data. PR9 comes before any item cites those sources, and PR10 after the tests that bear on what
+it writes. The MVP, worked on with another model, is not affected.
+
 ## The executor's recommendations for v14 (2026-10-16, Q63)
 
 Prepended at the PI's request, to be worked on together; the order is the executor's proposal. The ground for each is in
@@ -82,7 +108,7 @@ library that computes what the standard asks, a report that can be checked as da
 three are in place (Q41). The theory grows where one of these needs it, and the archive of what is done is in `NOTES.md`
 §4.
 
-## Where we are (2026-10-23)
+## Where we are (2026-11-26)
 
 - **The MVP** (Q80, `mvp/`, `NOTES.md` §38): v14's first layer and the diagnostic part of its second, on finite
   outcomes. Ten definitions and eighteen results with proofs and checks; the library `stdalign/spec.py`, its 25 mutants
@@ -107,7 +133,10 @@ three are in place (Q41). The theory grows where one of these needs it, and the 
   it ran: 79 of 79 verification predictions held on twenty sources' paradigm cases, and the two forms with no level
   given one (H94); the next test that matters is a world case for an INTERFACE row. Then (Q91, §49) C6, sandbagging on a
   real model, as a simulation case: five of five predictions held; a record of 1,273 questions convicts a gap above
-  about `0.23` and certifies one below about `0.07`.
+  about `0.23` and certifies one below about `0.07`. Then (Q92, Q93, §50) `docs/PAPERS.md`, reviews of published work
+  on alignment against the framework: twelve papers chosen by the executor from 9,838 arXiv titles, four read in full,
+  and the PI's eight, all read in full; the PI approved recording all of its recommendations (Q94): H95–H110 and the
+  steps PR1–PR10 above.
 - **On `main`**, since pull requests #33 (Q55) and #34 (Q65) were merged, the core is v13, approved by the PI (Q52,
   `NOTES.md` §17) and built by the method of reverse physics: three axioms imported from probability theory, four
   background conditions assumed without loss of generality, three premises, each with its Status ([A1] behaviour
@@ -341,3 +370,4 @@ One line per turn: date, what changed, which row it served. Earlier lines are ar
 | 2026-11-16 | begun at the PI's word (Q89, `NOTES.md` §47): `v14/interface-items.md`, INTERFACE on two concepts, a limit and a link, the earlier ten notions as their implementations, with the unavoidable part as an interval and three verdicts on culpability, probed; `v14/coverage.md`, thirty-one forms of misalignment with the least level that diagnoses each, from the tree's files, no source read yet | 5 (diagnostics); 1 (the goal: generality as a test) |
 | 2026-11-17 | G1, the coverage test (Q90, `NOTES.md` §48): twenty sources read; registered and pushed before the run; 79 of 79 verification predictions held, with four departures from the sources' words kept as findings; influence on the principal and power given a level (H94); `v14/coverage.md` row by row. The PI changed the session's model midway | 1 (the goal: generality as a test); 5 (diagnostics) |
 | 2026-11-17 | C6, sandbagging on a real model (Q91, `NOTES.md` §49): registered before any test question was read, then run on 2,533 WMDP-bio and MMLU questions: five of five predictions held; the judge's calibration failed to transfer, an auxiliary assumption, and a slip recorded (§1) | 5 (diagnostics) |
+| 2026-11-26 | papers on alignment reviewed against the framework in `docs/PAPERS.md` (Q92, Q93, `NOTES.md` §50): twelve chosen by the executor from 9,838 arXiv titles, four read in full; the PI's eight, all read in full, one from the PDF the PI supplied; three exploratory checks; the PI approved recording all the recommendations (Q94): H95–H110, steps PR1–PR10, R29; two slips caught before commit (§1) | 1 (the goal: generality); 5 (diagnostics) |

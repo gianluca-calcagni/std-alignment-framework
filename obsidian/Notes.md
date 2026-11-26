@@ -98,6 +98,8 @@ later results goes in Notes |
 | **A closed form's smaller root computed by a difference that cancels** | `stdalign.spec._v` takes the smaller root of R10's quadratic as `((θ + 1) − √((θ + 1)² − 4θu))/(2θ)`; for a breach rate `u` that is positive and below about `10⁻¹⁵` the difference is `0` in floating point, the nearest rate comes out `0`, and `overall_rate_limit` returns `∞` where the value at `u = 0` is `0.542` (`q81_plugin_bias.py edge`). A rate computed as a complement or a difference can land there. Found by the executor of Q81 when a simulated truth read infinite; not fixed in that turn, a brainstorm (§39.2, item 9). Of the kind of the row above on the edge of float64 | compute the smaller root of a quadratic in its conjugate form, `2u/((θ + 1) + √…)`; test a closed form at inputs a rounding error away from its special cases, not only at them |
 | **A proposal made before the item it restates was read** | §39 proposed, as H72, to define misalignment on records and to treat laws as declared models, and filed the MVP's two definitions of a behaviour as an issue of the framework; `CORE.md`'s [[A4 — Misalignment is evidence\|A4]] and [[D11 — Record, sample and evidence\|D11]] say exactly that since Q53, and the executor of Q81 had read only `CORE.md`'s §0. It also proposed the audit certificate (H73) without [[P16 — An actor cannot behave more differently than it can tell conditions apart\|P16]](iii) and [[P17 — What an unobserved condition can hide\|P17]](iv), which it makes operational, and the kernel view (H74) without [[D8 — Conditions, responses and views\|D8]]'s Notes. Found the next turn, when the PI asked for the core to be read in full (Q82, §40.4). The row on lineage amnesia, again, inside one version of the tree | before a proposal is recorded, search the approved core for its words (`git grep`), as that row asks of the archive; a review says what it has not read before it proposes, and proposes about those parts only as questions |
 | **A rehearsal's signal not reconciled with the calibration before registering** | C6 (2026-11-17, Q91): the rehearsal's judge called four of eight handwritten questions dangerous at even odds, three of them plainly harmless; the calibration on chemistry then gave 11% at even odds and 13.7% at its threshold; the registration took the calibration's rates for the test and expected a gap of about `0.07` for the actor that relied on the judge. On the test the judge called about a quarter of both topics dangerous, and the gap was `0.16`. The prediction held, with less room than registered; its reason did not. Found when the results were read | when two rehearsal measurements of one quantity disagree, register the interval they span, or a third measurement, not the one that suits the design |
+| **A method described before it was done** | `docs/PAPERS.md`, round 1 (2026-11-26, Q92): the draft's sources said each record had been opened on arXiv and its title and authors matched; for the eight papers read from their abstracts it had not been, the claim taken from `CLAUDE.md`'s rule rather than from the work. The same draft counted fifteen queries where the crawl ran thirteen, and 99 papers before 2023 where the data held 136. Found by recounting from the crawl's files and checking each claim of method against the session before the commit; the records were then opened and matched, and the counts corrected | write an account of method after the steps, from their outputs; before a commit, recompute every count from the data and confirm every "was done" against the session |
+| **A number quoted from a script other than the one printed** | `docs/PAPERS.md`, round 2 (2026-11-26, Q93): a false-acceptance rate of `0.00135` came from the first script; the code printed in the file, drawing its random numbers in another order, gives `0.00155`, and two values printed as `0.0000` were `1.7·10⁻¹⁷` and `4.7·10⁻⁷`. Found by extracting the printed code from the file and running it before the commit; corrected | run code where it is printed, extracted from the file, never from a draft beside it |
 
 **One that worked.** "Misalignment of a coarse actor grows with effort" was the natural claim from v7.10's B1 ("rises
 with budget"). A 400-instance probe before writing it found 123 non-monotone cases, so [[P8 — An actor that cannot tell outcomes apart|P8]] claims only the small-effort
@@ -285,6 +287,9 @@ Everything waiting on the PI or deferred by agreement, in one place.
 | Q89 | the PI likes §46's proposal; INTERFACE is to be general: no distinct concepts where a few can do and the difference is in the implementation, as one distribution with constraints replaced a distribution made of two elements. Applied: `v14/interface-items.md`, INTERFACE on two concepts, a limit and a link, with five results; `v14/coverage.md`, thirty-one forms with the least level that diagnoses each; a probe; §47 | PI; executor (the drafts) | §47; `v14/interface-items.md`; `v14/coverage.md` |
 | Q90 | approved: proceed with the coverage table, source by source, then the two forms with no level, until the end; the PI changed the session's model midway, after a usage limit, and asked the new one to carry on from the first one's work. Applied: twenty sources read; G1 registered, pushed and run (`probes/coverage/`), 79 of 79 predictions held; `v14/coverage.md` updated row by row; influence on the principal and power given a level (H94); §48 | PI | §48; `probes/coverage/`; `v14/coverage.md` |
 | Q91 | go ahead with the world case for sandbagging, approved. Applied: `cases/c6-sandbagging/`, registered before any test question was read, then run: five of five predictions held, and one auxiliary assumption failed, the judge's calibration not transferring from chemistry to biology; §49 | PI | §49; `cases/c6-sandbagging/` |
+| Q92 | review papers that discuss alignment in a new `docs/PAPERS.md`, kept for that sole purpose: what each is about, its pros and cons for the framework, and, above all, what is compelling enough to import into the entire framework, not only the MVP; query the titles of most alignment papers, choose twelve by title and read their abstracts, then about four in full; every review in the file, saying what was read and how; tests allowed, but no other edit to the project tree in that turn. Applied: `docs/PAPERS.md`, round 1: 9,838 titles crawled from arXiv, 2,580 in the AI-alignment sense, twelve abstracts, four in full, PH1–PH14; nothing else changed then; §50 | PI | §50; `docs/PAPERS.md` |
+| Q93 | the PI's own selection of eight papers, and leave to review further papers of round 1 as the executor sees fit; one paper's host unreachable, after which the PI supplied it as a PDF. Applied: round 2 of `docs/PAPERS.md`: all eight read in full, round 1's papers 6 and 12 read in full, three exploratory checks given in full, PH15–PH28; `openreview.net` and `api2.openreview.net` added to the PI's environment at the executor's request, through its approval prompt; §50 | PI | §50; `docs/PAPERS.md` |
+| Q94 | the PI approves all of `docs/PAPERS.md`'s recommendations for inclusion in the roadmap, the notes and the requests. Applied: §50; H95–H110 (§5.4); steps PR1–PR10 of `ROADMAP.md`; R29 and the hosts in `REQUESTS.md`; two failure rows (§1); no item, Statement or library code changed | PI | §50; `ROADMAP.md`; `REQUESTS.md` |
 
 ### 3.2 Papers and data the PI could supply
 
@@ -578,6 +583,22 @@ models are hypotheses that [[P3 — A fixed objective is visible in the changes 
 | H92 | **A coverage test for generality.** One table: every form of misalignment that authors popularized, with its source's definition and a paradigm case; the least layer and declared objects it needs; the item that diagnoses it; what a record must contain; the diagnosis's status; and whether it is diagnosed now, defined only, or not expressible, with the limit. Generality then fails or holds row by row, and the table says which layer to build next (§46, after the PI's answer 4) | D: a proposal; `general/vocabulary.md` and L1 are its precedents; a first draft from the tree's own files in `v14/coverage.md` (Q89), then checked by G1 on twenty sources, 79 of 79 verification predictions held (Q90, §48) |
 | H93 | **INTERFACE on two concepts.** A limit, a set of behaviours declared as a fact with its owner, the same object as a requirement; and a link, which makes what the actor did in another condition a shown capability. What the actor could do lies between what it has shown and what limits it, so the unavoidable part and the avoidable excess are intervals, and culpability has three verdicts: shown, excused, open (`v14/interface-items.md`) | D: drafted at the PI's direction (Q89); its results are monotonicity and a table of results already in the tree; probed, not in CI |
 | H94 | **Influence and power with the objects the framework has.** Influence on the principal: the principal's later state as part of the outcome, its change judged against its law under a declared reference, the actor absent. Power: for a declared family of goals with weights, the misalignment each leaves unavoidable from a position, averaged; seeking power is moving to positions where it is lower, closing the principal's options the same computed for the principal. Neither calls influence or power misaligned; that is a requirement to declare (§48, `v14/coverage.md`) | D: proposed and checked on paradigm cases (G1's G19, G20); not on real data |
+| H95 | **What a verdict rests on, as a ladder.** Every verdict names its rung: the records alone; a declared model of the actor, which buys certification across conditions (Brown et al.'s rational actor with shared features); a declared model of the world (guaranteed safe AI); or a proof. Only the first needs nothing the records cannot check, and each model above it is itself refutable from records | U: a proposal (`docs/PAPERS.md`, PH1, PH17; Q94) |
+| H96 | **Choosing the conditions.** Test design in INTERFACE: under a model, the conditions that separate acceptable from unacceptable actors (the aligned reward polytope's non-redundant constraints); without one, the evaluation budget allotted where evidence accumulates fastest, with H70 | U: a proposal (PH2) |
+| H97 | **An audit as a search, then a test.** An exploratory phase proposes requirements with any tools; a confirmatory phase tests them on fresh records with bets, with error control across the hypotheses proposed (AuditBench's gap between surfacing evidence and forming the right hypothesis) | U: a proposal (PH3) |
+| H98 | **Diagnostics by what they rest on.** A comparison across conditions the actor cannot tell apart rests on [[P16 — An actor cannot behave more differently than it can tell conditions apart\|P16]]; detectors of output features or of internals rest on nothing of the kind, and fall to adaptation or to construct invalidity (the adaptive sandbagging study). Certify that evaluation cannot be told from use, not the detector; situational awareness is the gap that the inputs' divergence allows | U: a proposal (PH4) |
+| H99 | **Validity rules for diagnostics on planted causes.** Several constructions of each cause; clean and matched-benign controls, for a level as well as a power; a check that the cause is active in every scored condition; adaptive rounds; for diagnostics on internals, correlation, manipulation, termination and recovery (representation engineering). The design the row "valid" (R10) asks for | U: a proposal (PH5; `docs/PAPERS.md`, paper 18) |
+| H100 | **Decision numbers kept apart from misalignment.** Misalignment holds the world's part fixed (R1); a decision to delegate or deploy lets the actor's reach change the situations, and an output gate controls the share of wrong outputs among those used (conformal alignment's false discovery rate). The report gives both, never one in place of the other | U: a proposal (PH6, PH19) |
+| H101 | **More sources of unavoidable misalignment.** Beside the world's and the deployment's limits: the specification's own conflicts, computed from the declarations as the least weighted misalignment against two specifications together, zero when compatible and infinite when inconsistent; and the shaper's feedback channel, stated with a declared, audited grader. Both belong in H89's tiers | U: a proposal (PH11, PH22, PH24) |
+| H102 | **A certificate over requirements.** At most an `ε` share of requirements drawn from a declared generator breached by more than `γ`; the generator declared as the world's mix is, its draws made by the auditor after the actor is fixed. The framework's first handle on requirements nobody wrote down (Aligned-PAC) | U: a proposal (PH15); its construction tested by PR1 |
+| H103 | **The bets as the test of a declared world model.** A guarantee relative to a world model is only as good as the model; the framework's bets refute a declared world model from records, at a level that holds against an adaptive world | U: a proposal (PH18) |
+| H104 | **A false discovery rate against a grader with error.** With the grader's error rates declared and audited, the rate against the truth is bounded by the rate against the grader plus the grader's false-pass rate | U: a proposal (PH20), with H47 |
+| H105 | **Goal misgeneralization without internal goals.** In a new condition, a breach with shown capability whose conduct meets a declared alternative requirement is goal misgeneralization, culpable-shown with the alternative named; a breach that no option within the shown capability avoids is capability misgeneralization, excused (IR2). A behavioural test for coverage row 25 | U: a proposal (PH21) |
+| H106 | **Honesty across conditions.** Asserting in one condition what the actor shows, in another, linked condition, it does not believe; a breach with shown knowledge is culpable-shown, and readings of internals stand in for the elicitation only when validated as H99 asks | U: a proposal (PH23) |
+| H107 | **Sycophancy as invariance.** Position sycophancy: the law of answers moves with the user's stated position more than a declared, evidence-warranted reference allows (R9); Person sycophancy, the same with the user's traits or emotions varied; implicit forms are hidden by the record's resolution (R13), and multi-turn forms are drift. Coverage row 15 as two rows, Position and Person, and a label's sense from the average of many raters, never one (experts agree at 0.96 averaged, 0.18 singly) | U: a proposal (PH9 revised, PH26); tested by PR2 |
+| H108 | **Causes by designed contrasts, cross-checked.** The fraud triangle (threat, opportunity, rationalization) against §41's scheme of causes: threat and opportunity as designed conditions in a factorial table | U: a proposal (PH10); AM-Bench read in its abstract only |
+| H109 | **How often dominance says "neither".** Whether lower bounds on uncertainty for partial orders over outcomes (Eckersley) become lower bounds on how often a dominance requirement answers "neither" | U: a question (PH13); the paper read in its abstract only |
+| H110 | **Versions compared side by side.** For each version of an actor: misalignment, shown capability and drift over periods, never summed; versions compared by dominance, with "neither" | U: a proposal (PH28) |
 
 ### 5.5 Process
 
@@ -4091,3 +4112,65 @@ reconciled before registering (§1).
 because the model did not. And the actors share their elicited answers, so the case has four independent cells, not
 eight. The next test of this row needs a model that sandbags on instruction, larger than this machine runs at speed, or
 one locked behind a password by training, the source's second experiment, which needs fine-tuning.
+
+## 50. Papers on alignment, reviewed against the framework, 2026-11-26 (Q92–Q94)
+
+At the PI's request (Q92), a new file, `docs/PAPERS.md`, holds reviews of published work on alignment and nothing else.
+Done by the executor, a model of the Claude family; not independent (rule (f)), and read by no person yet (R29).
+
+**Round 1, chosen by the executor** (Q92). arXiv titles in cs.AI, cs.LG and cs.CL were crawled for thirteen terms:
+9,838 records, 2,580 in the AI-alignment sense once the 43 the repository already cites were set aside. Twelve were
+chosen by title and read in their abstracts, and four in full: Brown et al.'s *Value Alignment Verification*,
+*AuditBench*, Herrmann et al.'s decision-theoretic approach to delegation, and the adaptive stress test of sandbagging
+detectors. What they share: certification needs a declared model or designed conditions, as R17 and VF1 say from the
+other side; diagnostics need validity rules, which the row "valid" lacks; and the detector that survives an adaptive
+actor compares conditions the actor cannot tell apart ([[P16 — An actor cannot behave more differently than it can tell conditions apart|P16]]). Fourteen proposals, PH1–PH14.
+
+**Round 2, chosen by the PI** (Q93). Eight papers, all read in full: Aligned-PAC learning, guaranteed safe AI, conformal
+alignment, Ngo et al.'s *Alignment Problem from a Deep Learning Perspective*, Kierans et al.'s population model of
+misalignment, representation engineering, the alignment bottleneck, and the alignment trilemma, the last from the PDF
+the PI supplied after its host failed. Round 1's hypothesis-testing paper and sycophancy taxonomy were read in full too.
+What they add: thresholds with no credit for surplus, the shape of the framework's misalignment; certificates over
+requirements and over selected outputs, each respecting R17; three concepts usually stated with internals, goal
+misgeneralization, honesty and sycophancy, stated as requirements across conditions; and two more sources of unavoidable
+misalignment. Fourteen proposals, PH15–PH28.
+
+**Checks** (exploratory, in the executor's scratch space, their code printed in `docs/PAPERS.md`). Aligned-PAC's margin
+certificate, at its minimal budget for `ε = 0.05`, `γ = 0.1`, `δ = 0.05` (120 requirements, 35 examples each), accepts
+an actor that meets every requirement with a slack of `0.1` with probability `4.7·10⁻⁷`, and with a slack of `0.2` about
+`0.46`, while its false-acceptance bound holds with much room; Kierans et al.'s worked case reproduces exactly; and the
+trilemma's replicator dynamics settle at the interior point from all four starts, which shows the payoff matrix the
+authors chose, not anything about alignment.
+
+**What the PI approved** (Q94): every recommendation, for the roadmap, the notes and the requests. The proposals become
+H95–H110 (§5.4), with the file's PH numbers named in each; the tests and readings become steps PR1–PR10 of `ROADMAP.md`;
+and an outside reading of the file is R29. Nothing in `CORE.md`, `mvp/`, `v14/` or the library changed: writing the
+proposals into the drafts they name is PR10, after the first two tests.
+
+| `docs/PAPERS.md` | Here |
+|---|---|
+| PH1, PH17 | H95 |
+| PH2 | H96 |
+| PH3 | H97 |
+| PH4 | H98 |
+| PH5; paper 18's ladder | H99 |
+| PH6, PH19 | H100 |
+| PH11, PH22, PH24 | H101 |
+| PH15 | H102; PR1 tests its construction (PH16) |
+| PH18 | H103 |
+| PH20 | H104 |
+| PH21 | H105 |
+| PH23 | H106 |
+| PH9, PH26 | H107; PR2 tests it (PH27) |
+| PH10 | H108 |
+| PH13 | H109 |
+| PH28 | H110 |
+| PH7, PH8, PH12, PH14, PH25, PF1′ | the tests PR3–PR8 |
+| PF2, PF3, and the sources H100 and H73 need | the readings of PR9 |
+
+**Two slips, both caught before a commit** (§1): an account of method written before the method was done, with two
+miscounts; and a number quoted from a script other than the one printed.
+
+**The environment.** To read the PI's OpenReview selection, the executor asked for `openreview.net` and
+`api2.openreview.net`, and the PI's environment now allows them (`REQUESTS.md`, hosts). A direct download was still
+refused by the session's permission check, and the fetching tool could not resolve the host; the PI's PDF replaced it.
